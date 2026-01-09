@@ -38,10 +38,10 @@
 
 ## 📊 DSA & Coding Profiles
 - 🔹 **LeetCode:** https://leetcode.com/u/raghav022/
-- 🔹 **HackerRank:** https://www.hackerrank.com/raghava2026
+- 🔹 **HackerRank:** https://www.hackerrank.com/profile/kraghavendra378
 - 🔹 **CodeChef:** https://www.codechef.com/users/raghav229x
 - 🔹 **Codeforces:** https://codeforces.com/profile/raghav229x
-- 🔹 **InterviewBit:** https://www.interviewbit.com/profile/raghav229x
+- 🔹 **InterviewBit:** https://www.interviewbit.com/profile/229x1a05k4-kuruva-raghavendra/
 - 🔹 **SPOJ:** https://www.spoj.com/users/raghav229x
 
 ---
