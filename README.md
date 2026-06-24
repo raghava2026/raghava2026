@@ -1,14 +1,14 @@
 # Hi 👋 I'm Raghavendra Kuruva
 
 🎓 Final Year B.Tech (CSE) Student  
-💻 Aspiring Software Engineer | MERN Stack | DSA  
+💻 Aspiring Software Engineer |Java Full Stack| MERN Stack | DSA  
 📍 India  
 
 ---
 
 ## 👨‍💻 About Me
 - Strong foundation in **Data Structures & Algorithms**
-- Hands-on experience with **MERN Full Stack Development**
+- Hands-on experience with **Java & MERN Full Stack Development**
 - Passionate about **problem solving, backend systems, and APIs**
 - Actively preparing for **product & service-based company interviews**
 
@@ -17,10 +17,10 @@
 ## 🛠️ Technical Skills
 - **Languages:** Java, Python, C  
 - **Web:** HTML, CSS, JavaScript  
-- **Frameworks:** React.js, Node.js, Express.js  
+- **Frameworks:** React.js,Spring,Spring boot, Node.js, Express.js  
 - **Databases:** MongoDB, SQL  
-- **Tools:** Git, GitHub, VS Code  
-- **Others:** NLP, REST APIs, Unity (Basics)
+- **Tools:** Git, GitHub, Docker  
+- **Others:** NLP, REST APIs
 
 ---
 
@@ -29,7 +29,7 @@
   Python, NLP, ArduPilot, QGroundControl  
 
 - 🌦 **Desktop Weather Widget**  
-  HTML, CSS, JavaScript, Weather API  
+  
 
 - ✈ **Flight Finder – Flight Search & Booking System**  
   MERN Stack (MongoDB, Express, React, Node)
